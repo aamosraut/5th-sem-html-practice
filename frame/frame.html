@@ -1,12 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<frameset rows="20%""">
+  </head>
+  <frameset rows="15%,*">
     <frame src="/frame/header.html" name="header"> </frame>
+    <frameset cols="15%,*">
+      <frame src="/frame/menu.html" name="menu"> </frame>
+      <frameset cols="75%,*">
         <frame src="/frame/main.html" name="main"> </frame>
-
-</frameset>
+        <frame src="/frame/photo.html" name="photo"> </frame>
+      </frameset>
+    </frameset>
+  </frameset>
+</html>
