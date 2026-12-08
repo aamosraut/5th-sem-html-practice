@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration</title>
+  </head>
+  <body>
+    <form>
+    <h1>Registration Form</h1>
+    <hr />
+    <table width="75%" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td>First Name:<input type="text" ></td>
+        <td>Middle Name:<input type="text" ></td>
+        <td>Last Name: <input type="text" > </td>
+      </tr>
+        <tr>
+            <td>Gender: <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female</td>
+            <td>Date of Birth: <input type="date"></td>
+            <td>Nationality: <input type="text"></td>
+        </tr>
+        <tr>
+          <td rowspan="2">Hobby/Interest</td>
+            <td> <input type="checkbox" name="hobbies" value="reading"> Reading </td>
+            <td><input type="checkbox" name="hobbies" value="music"> Music</td>
+            <td><input type="checkbox" name="hobbies" value="travel"> Travel</td>
+           
+        </tr>
+        <tr>
+           <td><input type="checkbox" name="hobbies" value="cooking"> Cooking</td>
+            <td><input type="checkbox" name="hobbies" value="sports"> Sports</td>
+            <td><input type="checkbox" name="hobbies" value="gaming"> Gaming</td>
+        </tr>
+        <tr>
+          <td>Address</td>
+          <td>
+            <select name="provience">
+              <option value="">Select Province</option>
+              <option value="Koshi">Koshi</option>
+              <option value="Madesh">Madesh</option>
+              <option value="Bagmati">Bagmati</option>
+              <option value="Gandaki">Gandaki</option>
+              <option value="Lumbini">Lumbini</option>
+              <option value="Karnali">Karnali</option>
+          </td>
+          <td><input type="text" placeholder="City"></td>
+          <td><input type="text" placeholder="District"></td>
+        </tr>
+        <tr>
+          <td>Comments</td>
+          <td colspan="30"><input type="text" placeholder="Enter your comments here"></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+    </table>
+    <div style="text-align: center;">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+    </form> 
+  </body>
+</html>
